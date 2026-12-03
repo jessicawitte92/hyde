@@ -1,37 +1,22 @@
+
 ---
 layout: default
 title: Home
 ---
 
-<div class="posts">
-  {% for post in paginator.posts %}
-  <div class="post">
-    <h1 class="post-title">
-      <a href="{{ post.url }}">
-        {{ post.title }}
-      </a>
-    </h1>
+# Your Name
 
-    <span class="post-date">{{ post.date | date_to_string }}</span>
+**Associate Professor, Department of Economics**  
+University Name
 
-    {{ post.content }}
-  </div>
-  {% endfor %}
-</div>
+Welcome to my personal academic website.
 
-<div class="pagination">
-  {% if paginator.next_page %}
-    <a class="pagination-item older" href="{{ site.baseurl }}page{{paginator.next_page}}">Older</a>
-  {% else %}
-    <span class="pagination-item older">Older</span>
-  {% endif %}
-  {% if paginator.previous_page %}
-    {% if paginator.page == 2 %}
-      <a class="pagination-item newer" href="{{ site.baseurl }}">Newer</a>
-    {% else %}
-      <a class="pagination-item newer" href="{{ site.baseurl }}page{{paginator.previous_page}}">Newer</a>
-    {% endif %}
-  {% else %}
-    <span class="pagination-item newer">Newer</span>
-  {% endif %}
-</div>
+I am an academic working on [brief description of your research interests]. My research focuses on [topic one], [topic two] and [topic three].
+
+## Academic profiles
+
+- [University profile](https://www.university.edu/your-profile)
+- [ORCID](https://orcid.org/0000-0000-0000-0000)
+- [Email](mailto:your.email@university.edu)
+- [Download my CV](cv.pdf)
+
