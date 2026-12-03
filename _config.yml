@@ -1,26 +1,32 @@
 # Dependencies
-markdown:         redcarpet
-highlighter:      pygments
 
-# Permalinks
-permalink:        pretty
-relative_permalinks: true
+# ==========================================
+# WEBSITE IDENTITY
+# Change these details to your own information
+# ==========================================
 
-# Setup
-title:            Hyde
-tagline:          'A Jekyll theme'
-description:      'A brazen two-column <a href="http://jekyllrb.com" target="_blank">Jekyll</a> theme that pairs a prominent sidebar with uncomplicated content. Made by <a href="https://twitter.com/mdo" target="_blank">@mdo</a>.'
-url:              http://hyde.getpoole.com
-baseurl:          /
+title: "Your Name"
+tagline: "Associate Professor | University Name"
+description: "Personal academic website"
 
+# Your own domain name
+url: "https://www.yourdomain.com"
+
+# Leave this empty if using your own domain
+baseurl: ""
+
+# Website author
 author:
-  name:           'Mark Otto'
-  url:            https://twitter.com/mdo
+  name: "Your Name"
 
-paginate:         5
+# ==========================================
+# WEBSITE SETTINGS
+# ==========================================
 
-# Custom vars
-version:          2.1.0
+markdown: kramdown
+permalink: pretty
 
-github:
-  repo:           https://github.com/poole/hyde
+# Keep the site simple: no blog or pagination
+exclude:
+  - README.md
+  - LICENSE.md
