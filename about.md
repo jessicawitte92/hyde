@@ -1,30 +1,39 @@
+
 ---
 layout: page
-title: About
+title: CV
 ---
 
-<p class="message">
-  Hey there! This page is included as an example. Feel free to customize it for your own use upon downloading. Carry on!
-</p>
+## Current position
 
-In the novel, *The Strange Case of Dr. Jeykll and Mr. Hyde*, Mr. Poole is Dr. Jekyll's virtuous and loyal butler. Similarly, Poole is an upstanding and effective butler that helps you build Jekyll themes. It's made by [@mdo](https://twitter.com/mdo).
+**2020–present**  
+Associate Professor, Department of Economics  
+University Name
 
-There are currently two themes built on Poole:
+## Previous positions
 
-* [Hyde](http://hyde.getpoole.com)
-* [Lanyon](http://lanyon.getpoole.com)
+**2017–2020**  
+Assistant Professor, University Name
 
-Learn more and contribute on [GitHub](https://github.com/poole).
+## Education
 
-## Setup
+**2017**  
+PhD in Economics, University Name
 
-Some fun facts about the setup of this project include:
+**2013**  
+MSc in Economics, University Name
 
-* Built for [Jekyll](http://jekyllrb.com)
-* Developed on GitHub and hosted for free on [GitHub Pages](https://pages.github.com)
-* Coded with [Sublime Text 2](http://sublimetext.com), an amazing code editor
-* Designed and developed while listening to music like [Blood Bros Trilogy](https://soundcloud.com/maddecent/sets/blood-bros-series)
+## Selected publications
 
-Have questions or suggestions? Feel free to [open an issue on GitHub](https://github.com/poole/issues/new) or [ask me on Twitter](https://twitter.com/mdo).
+- Author (2025). Title of article. *Journal Name*.
+- Author (2023). Title of article. *Journal Name*.
 
-Thanks for reading!
+## Research interests
+
+- Research area one
+- Research area two
+- Research area three
+
+## Other information
+
+[Download full CV as PDF](cv.pdf)
