@@ -1,29 +1,55 @@
 <head>
-  <link href="http://gmpg.org/xfn/11" rel="profile">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- Enable responsiveness on mobile devices-->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+  {% assign page_title = site.title | append: " · Digital Humanities Researcher, University of Bergen" %}
+  {% if page.url != "/" %}{% assign page_title = page.title | append: " · " | append: site.title %}{% endif %}
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <meta name="author" content="{{ site.author.name }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
 
-  <title>
-    {% if page.title == "Home" %}
-      {{ site.title }} &middot; {{ site.tagline }}
-    {% else %}
-      {{ page.title }} &middot; {{ site.title }}
-    {% endif %}
-  </title>
+  <!-- Social previews -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="{{ page_title }}">
+  <meta property="og:description" content="{{ site.description }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/public/img/banner.jpg' | absolute_url }}">
+  <meta name="twitter:card" content="summary">
 
-  <!-- CSS -->
-  <link rel="stylesheet" href="{{ site.baseurl }}public/css/poole.css">
-  <link rel="stylesheet" href="{{ site.baseurl }}public/css/syntax.css">
-  <link rel="stylesheet" href="{{ site.baseurl }}public/css/hyde.css">
-  <link rel="stylesheet" href="http://fonts.googleapis.com/css?family=PT+Sans:400,400italic,700|Abril+Fatface">
+  <!-- Structured data: tells Google this page is about a person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jessica Witte",
+    "honorificPrefix": "Dr",
+    "jobTitle": "Postdoctoral Research Fellow",
+    "url": "{{ site.url }}",
+    "image": "{{ '/public/img/banner.jpg' | absolute_url }}",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Bergen",
+      "department": "Center for Digital Narrative"
+    },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "University of Illinois Urbana-Champaign" },
+      { "@type": "CollegeOrUniversity", "name": "Hanover College" }
+    ],
+    "knowsAbout": ["Digital humanities", "Natural language processing", "Large language models", "Text mining", "Optical character recognition", "History of anorexia"],
+    "identifier": "https://orcid.org/0000-0003-1144-8065",
+    "sameAs": [
+      "https://orcid.org/0000-0003-1144-8065",
+      "https://github.com/jessicawitte92",
+      "https://www.linkedin.com/in/jessicawitte/",
+      "https://www.researchgate.net/profile/Jessica-Witte-2",
+      "https://www.uib.no/finn-ansatte/jessica-claire.witte"
+    ]
+  }
+  </script>
 
-  <!-- Icons -->
-  <link rel="apple-touch-icon-precomposed" sizes="144x144" href="{{ site.baseurl }}public/apple-touch-icon-144-precomposed.png">
-                                 <link rel="shortcut icon" href="{{ site.baseurl }}public/favicon.ico">
-
-  <!-- RSS -->
-  <link rel="alternate" type="application/rss+xml" title="RSS" href="/atom.xml">
+  <link rel="stylesheet" href="{{ '/public/css/site.css' | relative_url }}">
+  <link rel="apple-touch-icon-precomposed" sizes="144x144" href="{{ '/public/apple-touch-icon-144-precomposed.png' | relative_url }}">
+  <link rel="shortcut icon" href="{{ '/public/favicon.ico' | relative_url }}">
 </head>

@@ -1,22 +1,30 @@
-
 ---
 layout: default
 title: Home
 ---
 
-# Your Name
+<div class="home">
 
-**Associate Professor, Department of Economics**  
-University Name
+  <nav class="topnav" aria-label="Main">
+    <a href="{{ '/cv/' | relative_url }}">CV</a>
+    <a href="{{ '/contact/' | relative_url }}">Contact</a>
+  </nav>
 
-Welcome to my personal academic website.
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+      <h1>Dr Jessica Witte</h1>
+      <p class="role">Postdoctoral Research Fellow<br>
+        Center for Digital Narrative<br>
+        University of Bergen</p>
+      <ul class="links">
+        <li><a href="{{ '/cv/' | relative_url }}">Curriculum vitae</a></li>
+        <li><a href="{{ '/contact/' | relative_url }}">Contact &amp; links</a></li>
+      </ul>
+    </div>
+  </aside>
 
-I am an academic working on [brief description of your research interests]. My research focuses on [topic one], [topic two] and [topic three].
+  <div class="hero">
+    <img src="{{ '/public/img/banner.jpg' | relative_url }}" alt="Portrait of Jessica Witte peeking out from behind a terracotta curtain">
+  </div>
 
-## Academic profiles
-
-- [University profile](https://www.university.edu/your-profile)
-- [ORCID](https://orcid.org/0000-0000-0000-0000)
-- [Email](mailto:your.email@university.edu)
-- [Download my CV](cv.pdf)
-
+</div>

@@ -1,32 +1,30 @@
-# Dependencies
+title: "Jessica Witte"
+tagline: "Postdoctoral Researcher in Digital Narrative · University of Bergen"
+description: "Jessica Witte is a postdoctoral research fellow at the Center for Digital Narrative, University of Bergen, working on language models, text mining, and the digital humanities."
 
-# ==========================================
-# WEBSITE IDENTITY
-# Change these details to your own information
-# ==========================================
-
-title: "Your Name"
-tagline: "Associate Professor | University Name"
-description: "Personal academic website"
-
-# Your own domain name
-url: "https://www.yourdomain.com"
-
-# Leave this empty if using your own domain
+url: "https://jessicawitte.io"
 baseurl: ""
 
-# Website author
 author:
-  name: "Your Name"
-
-# ==========================================
-# WEBSITE SETTINGS
-# ==========================================
+  name: "Jessica Witte"
 
 markdown: kramdown
 permalink: pretty
 
-# Keep the site simple: no blog or pagination
+plugins:
+  - jekyll-sitemap
+
+# Single-page site: keep Hyde's demo content out of the build
 exclude:
   - README.md
   - LICENSE.md
+  - cv.pdf
+  - about.md
+  - atom.xml
+  - _posts
+  - _layouts/post.html
+  - _layouts/page.html
+  - _includes/sidebar.html
+  - public/css/hyde.css
+  - public/css/poole.css
+  - public/css/syntax.css
